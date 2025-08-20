@@ -6,6 +6,6 @@ let workDays = 5;
 
 let needToWork = 40;
 let needDaysForWork= needToWork/workHoursPerDay;
-console.log(needDaysForWork>8);
+console.log(needDaysForWork>=8);
 
-console.log('Это будет стоить: ' + perHourPay*needDaysForWork);
+console.log('Это будет стоить: ' + perHourPay*needToWork);
